@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How freelance income becomes a federal tax bill (2026)</title>
+  <desc id="d">Gross revenue minus expenses equals net profit. Net profit feeds self-employment tax and, after adjustments, the standard deduction and QBI deduction, income tax. The two add up to total federal tax, paid in four estimated payments. Example figures for Jess: 80,000 revenue, 66,000 net profit, 9,325.50 SE tax, 4,094.78 income tax, 13,420.28 total.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5A5148"/></marker>
+  </defs>
+  <rect width="760" height="640" fill="#FBF6EC"/>
+  <text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1F1B16">From revenue to tax bill (2026, single filer)</text>
+  <text x="380" y="56" text-anchor="middle" font-size="12" fill="#5A5148">Example numbers: Jess, a sole proprietor in Washington (see Worked Example)</text>
+
+  <g font-size="14" fill="#1F1B16">
+    <rect x="255" y="76" width="250" height="52" rx="10" fill="#F3E9D2" stroke="#1F1B16" stroke-width="1.5"/>
+    <text x="380" y="98" text-anchor="middle" font-weight="700">Gross revenue</text>
+    <text x="380" y="117" text-anchor="middle">$80,000</text>
+
+    <rect x="255" y="160" width="250" height="52" rx="10" fill="#F3E9D2" stroke="#1F1B16" stroke-width="1.5"/>
+    <text x="380" y="182" text-anchor="middle" font-weight="700">− Business expenses (Sched. C)</text>
+    <text x="380" y="201" text-anchor="middle">$14,000</text>
+
+    <rect x="255" y="244" width="250" height="52" rx="10" fill="#CFE8F5" stroke="#1F1B16" stroke-width="1.5"/>
+    <text x="380" y="266" text-anchor="middle" font-weight="700">= Net profit</text>
+    <text x="380" y="285" text-anchor="middle">$66,000</text>
+
+    <rect x="40" y="340" width="300" height="70" rx="10" fill="#FFFFFF" stroke="#D9482F" stroke-width="2"/>
+    <text x="190" y="362" text-anchor="middle" font-weight="700">Self-employment tax (Sched. SE)</text>
+    <text x="190" y="381" text-anchor="middle" font-size="12">net profit × 92.35% × 15.3%</text>
+    <text x="190" y="400" text-anchor="middle">$9,325.50</text>
+
+    <rect x="420" y="340" width="300" height="160" rx="10" fill="#FFFFFF" stroke="#1D6F6A" stroke-width="2"/>
+    <text x="570" y="362" text-anchor="middle" font-weight="700">Income tax</text>
+    <text x="440" y="384" font-size="12">  Net profit                     $66,000.00</text>
+    <text x="440" y="402" font-size="12">− ½ SE tax                        $4,662.75</text>
+    <text x="440" y="420" font-size="12">= AGI                            $61,337.25</text>
+    <text x="440" y="438" font-size="12">− Standard deduction        $16,100.00</text>
+    <text x="440" y="456" font-size="12">− QBI deduction                $9,047.45</text>
+    <text x="440" y="474" font-size="12">= Taxable income             $36,189.80</text>
+    <text x="570" y="494" text-anchor="middle">Brackets → $4,094.78</text>
+
+    <rect x="230" y="534" width="300" height="52" rx="10" fill="#F2B632" stroke="#1F1B16" stroke-width="1.5"/>
+    <text x="380" y="556" text-anchor="middle" font-weight="700">Total federal tax: $13,420.28</text>
+    <text x="380" y="575" text-anchor="middle" font-size="12">20.3% of net profit · 16.8% of gross</text>
+
+    <text x="380" y="614" text-anchor="middle" font-size="13" fill="#5A5148">Paid as 4 estimated payments of $3,355.07 (Apr 15 · Jun 15 · Sep 15 · Jan 15)</text>
+  </g>
+
+  <g stroke="#5A5148" stroke-width="1.8" fill="none" marker-end="url(#a)">
+    <line x1="380" y1="128" x2="380" y2="156"/>
+    <line x1="380" y1="212" x2="380" y2="240"/>
+    <path d="M330 296 L190 336"/>
+    <path d="M430 296 L570 336"/>
+    <path d="M190 410 L330 530"/>
+    <path d="M570 500 L430 530"/>
+  </g>
+</svg>

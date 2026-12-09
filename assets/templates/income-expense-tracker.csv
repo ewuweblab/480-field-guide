@@ -1,0 +1,3 @@
+Date,Type (Income / Expense / Owner draw / Tax payment / Transfer),Client or vendor,Description,Category (Schedule C line or service),Amount,Payment method,WA classification (Service / Retailing / Wholesaling / n-a),Sales tax collected,Invoice # or receipt link,Business purpose (meals / travel / gifts),Tax set-aside moved (Y/N)
+2026-01-05,Income,Example Client LLC,Logo deposit (50%),Branding,1500.00,ACH,Service,0.00,INV-001,,Y
+2026-01-07,Expense,Adobe,Creative Cloud monthly,Software & subscriptions,-69.99,Business card,n-a,,receipt-0107.pdf,,

@@ -1,0 +1,29 @@
+Category,Line item,Monthly amount,Yearly amount (x12),Notes
+Debt,Credit card minimum payment,,,
+Debt,Student loan payment,,,
+Debt,Other loan payment,,,
+Home and utilities,Rent or mortgage,,,
+Home and utilities,Electric,,,
+Home and utilities,Gas/heat,,,
+Home and utilities,Water/sewer/garbage,,,
+Home and utilities,Internet (personal share),,,
+Home and utilities,Phone (personal share),,,
+Personal,Groceries,,,
+Personal,Clothing,,,
+Personal,Hygiene and household,,,
+Personal,Out-of-pocket medical,,,
+Transportation,Car payment or lease,,,
+Transportation,Car insurance,,,
+Transportation,Gas and maintenance,,,
+Transportation,Transit,,,
+Insurance,Health insurance (if not deducted in business budget),,,
+Insurance,Renter's or homeowner's insurance,,,
+Insurance,Life insurance,,,
+Dependents,Childcare or elder care,,,
+Dependents,Pet care,,,
+TOTAL,Monthly needs subtotal,,,Sum of all needs
+FORMULA,Yearly needs,,,= monthly needs x 12
+FORMULA,After-tax budget,,,= yearly needs x 2
+FORMULA,Wants (30%),,,= budget x 0.30
+FORMULA,Savings (20%),,,= budget x 0.20
+FORMULA,Personal income goal,,,= budget / (1 - set-aside rate); set-aside 0.20 to 0.30

@@ -1,0 +1,33 @@
+Category,Line item,Monthly amount,Yearly amount (x12),Notes
+Office,Rent or coworking,,,Skip if home studio
+Office,Software subscriptions,,,Adobe CC; Figma; fonts; accounting; cloud storage
+Office,Hardware (amortized),,,Computer replacement every 3-4 years / 36-48 months
+Office,Supplies and postage,,,
+Office,Internet and phone (business share),,,
+Office,Furniture and equipment,,,
+Marketing,Website hosting and domain,,,
+Marketing,Portfolio platforms,,,
+Marketing,Advertising,,,
+Marketing,Printed collateral and swag,,,
+Marketing,Events conferences and travel,,,
+Marketing,Client gifts,,,$25 per recipient per year deductible limit
+Team,Your pay (pre-tax),,,Personal income goal / 12
+Team,Subcontractors,,,
+Team,Accountant or CPA,,,
+Team,Lawyer,,,
+Benefits,Health insurance,,,See Benefits page
+Benefits,Retirement contributions,,,
+Benefits,Disability insurance,,,
+Benefits,Professional development,,,1-3% of revenue
+Debt,Business credit card,,,
+Debt,Equipment loan,,,
+Compliance,Business licenses and endorsements,,,
+Compliance,Liability / E&O insurance,,,
+Compliance,Professional dues (AIGA etc.),,,
+TOTAL,Monthly business expenses,,,
+FORMULA,Yearly business expenses,,,= monthly x 12
+FORMULA,Business savings goal,,,Start with 2 months of operating expenses
+FORMULA,Business-level tax,,,C corporations only; pass-throughs enter 0
+FORMULA,Profit goal,,,
+FORMULA,Business revenue goal,,,= expenses + savings + business tax + profit
+FORMULA,Baseline hourly rate,,,= revenue goal / billable hours per year
